@@ -2,18 +2,20 @@
 
 # Mono
 
-**A calm place for your projects, tasks, notes and habits. On your Mac, and only on your Mac.**
+**A calm place for your projects, tasks and notes. Your work is kept on your Mac.**
 
 [**Download the latest beta**](https://github.com/lakshya-aggarwal/mono-beta/releases/latest) · [Report a bug or share an idea](https://github.com/lakshya-aggarwal/mono-beta/issues/new) · [What's new](https://github.com/lakshya-aggarwal/mono-beta/releases)
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="media/today-light.jpg">
-  <img alt="Mono's Today screen: a Daily brief, Focus streak, Project progress, Due today and Habits arranged as widgets" src="media/today-dark.jpg" width="900">
+  <img alt="Mono's Today screen: a Daily brief, Focus streak, Project progress, Due today and Habits (from an earlier beta) arranged as widgets" src="media/today-dark.jpg" width="900">
 </picture>
+
+<sub>Screenshots are from an earlier beta. Habits have since moved out of Mono.</sub>
 
 </div>
 
-Mono (The Mono System) brings Boards, Notes and Habits together in one quiet app. Group them into Projects, see what matters on a Today screen you arrange yourself, and keep your notes as plain Markdown files on your own disk. There is no account, no sync and nothing to sign up for.
+Mono (The Mono System) brings Boards and Notes together in one quiet app. Group them into Projects, see what matters on a Today screen you arrange yourself, and keep your notes as plain Markdown files on your own disk. No account is needed; signing in is optional, and nothing syncs yet.
 
 > [!NOTE]
 > Mono is in **public beta**. It is stable enough for daily use, but keep a backup of anything important, and please [tell us](#feedback) when something feels off.
@@ -26,7 +28,6 @@ Mono (The Mono System) brings Boards, Notes and Habits together in one quiet app
   - [Projects](#projects)
   - [Boards](#boards)
   - [Notes](#notes)
-  - [Rhythm, for habits](#rhythm-for-habits)
   - [Written on your Mac](#written-on-your-mac)
   - [Everything else](#everything-else)
   - [Connecting an AI tool](#connecting-an-ai-tool)
@@ -41,11 +42,11 @@ Mono (The Mono System) brings Boards, Notes and Habits together in one quiet app
 
 **You need** a Mac running macOS 12 Monterey or later. The on-device writing features need macOS 26 with Apple Intelligence turned on.
 
-1. Download `The-Mono-System-<version>-macos.zip` from the [latest release](https://github.com/lakshya-aggarwal/mono-beta/releases/latest).
-2. Open the zip and drag **The Mono System** into your **Applications** folder.
+1. Download `Mono-<version>-macos.zip` from the [latest release](https://github.com/lakshya-aggarwal/mono-beta/releases/latest).
+2. Open the zip and drag **Mono** into your **Applications** folder.
 3. Open it. The beta is not notarised by Apple yet, so the first time macOS may say it cannot check the app:
    - open **System Settings > Privacy & Security**,
-   - scroll down to the message about The Mono System,
+   - scroll down to the message about Mono,
    - choose **Open Anyway**, then confirm.
 
 You only do this once. After that, Mono opens like any other app.
@@ -65,8 +66,6 @@ You only do this once. After that, Mono opens like any other app.
 
 Today is a grid of widgets. Keep the ones you use, drop the rest, and drag them into the order that suits your morning. Choose **Edit Today** from the View menu, or press and hold any widget.
 
-<p align="center"><img alt="Dragging the Habits widget to the front of the row on Today" src="media/today-arrange.gif" width="820"></p>
-
 Each widget can be resized and customised: pick which Board or Project it follows, how many rows it shows, its title and its tint. Widgets you can add:
 
 | Widget | What it shows |
@@ -74,18 +73,15 @@ Each widget can be resized and customised: pick which Board or Project it follow
 | **Daily brief** | Two sentences on your day, written on your Mac |
 | **Due today** | Cards due today, overdue ones first |
 | **Up next** | What is still open, by due date or by priority |
-| **Day timeline** | Today by the clock: timed cards, habits and reminders, with a line for now |
+| **Day timeline** | Today by the clock: timed cards and reminders, with a line for now |
 | **Week ahead** | The next seven days and what is due on each |
-| **Focus streak** | How many of today's habits are done, and how the week went |
-| **Habits** | Check off today's habits without leaving Today |
-| **Habit heatmap** | One habit, or all of them, over the past weeks |
 | **Project progress** | A Project's Boards and how much of each is done |
 | **Project digest** | A Project's week, written on your Mac |
 | **Board glance** | One Board's columns at a glance |
 | **Upcoming reminders** | The next reminders to fire, and what they are for |
 | **Done today** | What you finished today |
 | **Recent notes**, **Pinned note**, **Scratchpad**, **Tag** | Your writing, a tap away |
-| **Quick capture** | A new card, note or habit in one click |
+| **Quick capture** | A new card or note in one click |
 
 ### Projects
 
@@ -122,13 +118,9 @@ Notes are Markdown. Choose a folder in **Settings > Notes Folder** and every not
 
 The **Scratchpad** is always one click away for anything you want to jot down before deciding where it goes.
 
-### Rhythm, for habits
+### Habits
 
-Rhythm tracks habits with a ring for today, a streak for each habit and a week strip above. Check one off and watch the ring close.
-
-<p align="center"><img alt="Checking off Evening walk in Rhythm; the ring fills to 3 of 4" src="media/habit-check.gif" width="760"></p>
-
-Habits can run daily, on weekdays or a few times a week, with their own colour, icon, time and reminder.
+Habits and their reminders left Mono in 0.9.8. Habits you already had stay stored in the app, and **Export Everything** includes your check-ins. The separate habits app is not released yet.
 
 ### Written on your Mac
 
@@ -139,11 +131,11 @@ Where Apple Intelligence is available, Mono writes two things for you, entirely 
 
 <p align="center"><img alt="A Project digest describing the week's completed cards and edited notes" src="media/digest-dark.jpg" width="820"></p>
 
-Nothing you write is sent anywhere to do this. Where Apple Intelligence is off, or does not support your language yet, these features stay hidden.
+With Apple Intelligence, nothing you write is sent anywhere to do this. If you choose another AI provider for them (see [privacy](#your-data-and-privacy)), what they read goes to that provider. Where Apple Intelligence is off, or does not support your language yet, these features stay hidden.
 
 ### Everything else
 
-- **Search** everything (notes, cards, boards, habits) with <kbd>⌘</kbd> <kbd>K</kbd>. Add `#tag` to narrow it down.
+- **Search** everything (notes, cards and boards) with <kbd>⌘</kbd> <kbd>K</kbd>. Add `#tag` to narrow it down.
 - **Two themes**: High Clarity (light) and Espresso (dark), or follow your Mac.
 - **Import** a folder of Markdown notes; **export** your notes, a Board as Markdown, or everything as JSON.
 - **Shortcuts and Siri** can open a Project or summarise one.
@@ -151,36 +143,46 @@ Nothing you write is sent anywhere to do this. Where Apple Intelligence is off, 
 
 ### Connecting an AI tool
 
-1. Open **Settings > AI agents** and turn on **Local MCP**.
-2. Tap the row for your tool to copy its set-up:
+1. Open **Settings > AI** and turn on **Let AI tools use Mono**.
+2. Choose **Connect a tool**, pick yours and copy its set-up:
    - **Claude Code:** paste the `claude mcp add …` command into a terminal.
    - **Cursor:** paste the block into `~/.cursor/mcp.json`.
    - **Claude Desktop:** paste the block into `~/Library/Application Support/Claude/claude_desktop_config.json`. It needs [Node](https://nodejs.org).
 3. Restart the tool.
 
-The connection only listens on your own Mac and needs the pairing token. The tool asks you in Mono before it deletes anything, and every change it makes can be undone from **Settings > Agent activity**.
+The connection only listens on your own Mac and needs the pairing token. The tool asks you in Mono before it deletes anything, and every change it makes can be undone from **Settings > AI > Agent activity**. The tool you connect may send what it reads to its own provider.
 
 ## Keyboard shortcuts
 
 | Shortcut | Does |
 | :-- | :-- |
-| <kbd>⌘</kbd> <kbd>1</kbd> to <kbd>⌘</kbd> <kbd>4</kbd> | Today, Flow, Rhythm, Vault |
-| <kbd>⌘</kbd> <kbd>N</kbd> | New card, note, habit or Project, depending on where you are |
+| <kbd>⌘</kbd> <kbd>1</kbd> to <kbd>⌘</kbd> <kbd>3</kbd> | Today, Flow, Vault |
+| <kbd>⌘</kbd> <kbd>N</kbd> | New card, note or Project, depending on where you are |
 | <kbd>⌘</kbd> <kbd>K</kbd> | Search |
 | <kbd>⌘</kbd> <kbd>,</kbd> | Settings |
 | <kbd>Esc</kbd> | Leave Edit Today, close a sheet |
 
 ## Your data and privacy
 
-- Everything stays on your Mac. There is no account, no cloud and no analytics.
-- Boards, cards and habits live in a database inside the app's own sandbox. Notes live there too, until you pick a folder in **Settings > Notes Folder**; from then on they are Markdown files in that folder.
-- The app only goes online when you ask it to: **Check for updates** and **Send feedback** open pages on GitHub in your browser.
+- Your Boards and Notes are stored on your Mac. There are no analytics, and nothing syncs.
+- Boards and cards live in a database inside the app's own sandbox. Notes live there too, until you pick a folder in **Settings > Notes Folder**; from then on they are Markdown files in that folder.
+
+**Accounts are optional.** Mono works fully without one. If you sign in with Google or email, Mono's server (Supabase, in Tokyo) stores your email address, your name and picture link if Google provides them, a scrambled form of your password if you use email, and sign-in records including IP address and device details. It does not receive your Boards or Notes. Signing up with email is not reliable yet: the confirmation message may never arrive.
+
+**When Mono goes online:**
+
+- **Updates:** it asks before the first check, then checks GitHub once a day.
+- **Link previews:** on by default, Mono visits the web addresses you put in cards and notes. Turn this off in Settings.
+- **Exchange rates:** fetched from open.er-api.com when the Tracker holds another currency.
+- **Accounts:** when you sign in, and to keep you signed in.
+- **AI, if you set it up:** a cloud provider you add with your own key, or a model server on another computer, receives what each feature reads. AI tools you connect may do the same.
+- **When you ask:** Send feedback and other links open in your browser.
+
+Any server Mono contacts can see your IP address.
 
 ## Updating
 
-**Settings > About > Check for updates** opens the [Releases page](https://github.com/lakshya-aggarwal/mono-beta/releases). Download the newer zip and replace the app in Applications. Your data stays where it is.
-
-Updates do not install themselves in this beta yet.
+Mono updates itself. It checks once a day after asking you, and you can check any time with **Mono > Check for Updates…**. Your data stays where it is.
 
 ## Feedback
 
@@ -195,7 +197,7 @@ You need a free GitHub account to open an issue. Issues here are public, so leav
 
 - Mac only for now: no iPhone app, and no sync between devices.
 - The app is not notarised yet, hence the one-time **Open Anyway**.
-- Updates are downloaded by hand.
+- Signing up with email may not work, and there is no password reset or in-app account deletion yet.
 
 ## FAQ
 
