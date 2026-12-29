@@ -167,7 +167,7 @@ The connection only listens on your own Mac and needs the pairing token. The too
 - Your Boards and Notes are stored on your Mac. There are no analytics, and nothing syncs.
 - Boards and cards live in a database inside the app's own sandbox. Notes live there too, until you pick a folder in **Settings > Notes Folder**; from then on they are Markdown files in that folder.
 
-**Accounts are optional.** Mono works fully without one. If you sign in with Google or email, Mono's server (Supabase, in Tokyo) stores your email address, your name and picture link if Google provides them, a scrambled form of your password if you use email, and sign-in records including IP address and device details. It does not receive your Boards or Notes. Signing up with email is not reliable yet: the confirmation message may never arrive.
+**Accounts are optional.** Mono works fully without one. If you sign in with Google or email, Mono's server (Supabase, in Tokyo) stores your email address, your name and picture link if Google provides them, a scrambled form of your password if you use email, and sign-in records including IP address and device details. It does not receive your Boards or Notes. To have your account deleted, email lakshya.aggarwal.007@gmail.com from the address you signed up with. Signing up with email is not reliable yet: the confirmation message may never arrive.
 
 **When Mono goes online:**
 
