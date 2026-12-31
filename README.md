@@ -57,7 +57,7 @@ You only do this once. After that, Mono opens like any other app.
 ### First run
 
 - **Choose a Notes Folder** in **Settings > Notes Folder**, and every Note becomes a Markdown file there.
-- **Bring notes in** with **Settings > Import**, or by dragging a folder of Markdown files onto the window. You see what it holds before anything is written, and importing it again makes no copies.
+- **Bring notes in** with **Settings > Import Folder**, or by dragging a folder of Markdown files onto the window. You see what it holds before anything is written, and importing it again makes no copies.
 - **Start a Project** from Flow with **New Project**. It comes with a Board and an Overview.
 
 ## A tour
@@ -136,6 +136,7 @@ With Apple Intelligence, nothing you write is sent anywhere to do this. If you c
 ### Everything else
 
 - **Search** everything (notes, cards and boards) with <kbd>⌘</kbd> <kbd>K</kbd>. Add `#tag` to narrow it down.
+- **Lists and Trackers**: in the Vault, the arrow beside **New note** also makes a Checklist, Watchlist, Collection or Tracker.
 - **Two themes**: High Clarity (light) and Espresso (dark), or follow your Mac.
 - **Import** a folder of Markdown notes; **export** your notes, a Board as Markdown, or everything as JSON.
 - **Shortcuts and Siri** can open a Project or summarise one.
@@ -167,7 +168,7 @@ The connection only listens on your own Mac and needs the pairing token. The too
 - Your Boards and Notes are stored on your Mac. There are no analytics, and nothing syncs.
 - Boards and cards live in a database inside the app's own sandbox. Notes live there too, until you pick a folder in **Settings > Notes Folder**; from then on they are Markdown files in that folder.
 
-**Accounts are optional.** Mono works fully without one. If you sign in with Google or email, Mono's server (Supabase, in Tokyo) stores your email address, your name and picture link if Google provides them, a scrambled form of your password if you use email, and sign-in records including IP address and device details. It does not receive your Boards or Notes. To have your account deleted, email lakshya.aggarwal.007@gmail.com from the address you signed up with. Signing up with email is not reliable yet: the confirmation message may never arrive.
+**Accounts are optional.** Mono works fully without one. If you sign in with Google or email, Mono's server (Supabase, in Tokyo) stores your email address, your name and picture link if Google provides them, a scrambled form of your password if you use email, and sign-in records including IP address and device details. It does not receive your Boards or Notes. To delete your account, sign in and choose **Settings > Account > Delete account**. This permanently deletes your account and sign-in details from Mono's server; your Boards and Notes stay on your Mac. If you cannot sign in, email lakshya.aggarwal.007@gmail.com from the address you signed up with. Signing up with email is not reliable yet: the confirmation message may never arrive.
 
 **When Mono goes online:**
 
@@ -176,7 +177,7 @@ The connection only listens on your own Mac and needs the pairing token. The too
 - **Exchange rates:** fetched from open.er-api.com when the Tracker holds another currency.
 - **Accounts:** when you sign in, and to keep you signed in.
 - **AI, if you set it up:** a cloud provider you add with your own key, or a model server on another computer, receives what each feature reads. AI tools you connect may do the same.
-- **When you ask:** Send feedback and other links open in your browser.
+- **When you ask:** Send feedback and other links open in your browser, and Email privately opens your mail app.
 
 Any server Mono contacts can see your IP address.
 
@@ -189,15 +190,16 @@ Mono updates itself. It checks once a day after asking you, and you can check an
 This is a beta, and your feedback shapes what comes next.
 
 - In the app: **Settings > About > Send feedback**, or **Help > Send feedback**. It opens a new issue here with your app and macOS versions filled in. Nothing is sent until you press Submit.
+- For anything private, choose **Settings > About > Email privately**. It opens an email with your app and macOS versions filled in, and nothing is sent until you send it. Or write to lakshya.aggarwal.007@gmail.com yourself.
 - Or [open an issue](https://github.com/lakshya-aggarwal/mono-beta/issues/new) yourself. Please say what you did, what you expected and what happened instead. A screenshot helps a lot.
 
-You need a free GitHub account to open an issue. Issues here are public, so leave out anything private.
+You need a free GitHub account to open an issue, but not to email. Issues here are public, so leave out anything private.
 
 ## Known limits
 
 - Mac only for now: no iPhone app, and no sync between devices.
 - The app is not notarised yet, hence the one-time **Open Anyway**.
-- Signing up with email may not work, and there is no password reset or in-app account deletion yet.
+- Signing up with email may not work, and there is no password reset yet.
 
 ## FAQ
 
